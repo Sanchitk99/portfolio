@@ -233,6 +233,15 @@ const certificationData = [
         certificate_link: 'assets/Certificates/certificate-sigma-50-672b17223c33c36b830d9022.pdf',
         preview_image: '',
     },
+    {
+        title: 'Developing Soft Skills and Personality',
+        platform: 'NPTEL',
+        category: 'Professional Development',
+        skills: ['Communication', 'Personality Development', 'Soft Skills'],
+        issue_year: '2026',
+        certificate_link: 'assets/Certificates/DevelopingSoftSkills.pdf',
+        preview_image: '',
+    },
 ];
 
 let roleIndex = 0;
